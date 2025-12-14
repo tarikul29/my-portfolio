@@ -1,0 +1,290 @@
+*{
+    padding: 0px;
+    margin: 0%;
+}
+/* navber start */
+.navber{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    background-color: #170550;
+    padding-left: 150px;
+    padding-right: 150px;
+
+    
+}
+
+.manu{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    cursor: pointer;
+    color: white;
+}
+.logo{
+    width: 150;
+    height: 55px;
+}
+/* navber end */
+
+
+.hover:hover{
+    background-color: rgb(42, 114, 114);
+    opacity: 0.6s;
+    border-radius: 20px;
+   padding-left: 5px;
+   padding-right: 10px;
+}
+.btn{
+    background-color:white;
+    padding: 10px 40px;
+    color: #461959;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+
+}
+/* banner part start */
+
+
+.banner{
+   display: flex;
+   align-items: center;
+   background-color: #31065A;
+   padding-left: 150px;
+   padding-right: 150px;
+
+}
+.hi{
+    color: #F86F03;
+    font-size: 30px;
+    margin-bottom: 6px;
+    font-weight: 700px;
+}
+.name{
+    color: white;
+    margin-bottom: 6px;
+}
+.and{
+    color:white;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.Frontend{
+    color: #F86F03;
+}
+.Lorem{
+    color: white;
+}
+.s{
+    margin-top: 36px;
+    margin-bottom: 32px;
+
+}
+.s > a > img {
+    margin-right: 24px;
+    border: 1px white solid;
+    padding: 8px;
+    border-radius: 100%;
+}
+.cv{
+    background-color: #F86F03;
+    padding: 10px 40px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+/* header end */
+#Tarikul{
+    background-color: #170550;
+    padding-top: 65px;
+    padding-bottom: 160px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+.About{
+   text-align: center; 
+}
+.section{
+    display: flex;
+    align-items: center;
+    gap: 123px;
+}
+.Read{
+    background-color:white;
+    padding: 10px 40px;
+    color: #461959;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+.Services-section{
+  background-color: #31065A;  
+  padding-left: 150px;
+  padding-right: 150px;
+  padding-top: 76px;
+  padding-bottom: 162px;
+
+}
+
+
+.My-Services{
+    text-align: center;
+}
+.web-apps-chart{
+    display: flex;
+      padding-left: 150px;
+  padding-right: 150px;
+  padding-top: 76px;
+  padding-bottom: 40px;
+  gap: 20px;
+
+    
+}
+
+.Web-Development{
+    background-color: white;
+    counter-reset: #170550;
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-bottom: 10px;
+    border-radius: 10%;
+}
+
+.Apps-Development{
+ background-color: white;
+    counter-reset: #170550;
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-bottom: 10px;
+    border-radius: 10%;
+}
+
+.Digital-Marketing{
+     background-color: white;
+    counter-reset: #170550;
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-bottom: 10px;
+    border-radius: 10%;
+}
+.crad{
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+/* My-Skills start */
+
+
+
+.My-Skills{
+background-color: #170550;
+padding-top: 76px;
+padding-bottom: 180px;
+   padding-left: 150px;
+  padding-right: 150px;
+
+}
+.all-Skill{
+    margin-top: 127px;
+}
+.html > h5{
+    width: 150px;
+}
+
+.My-Skill{
+  text-align: center;
+}
+
+.html{
+    justify-content: space-between;
+    color: white;
+    display: flex;
+    margin-top: 45px;
+}
+
+.span{
+    background-color: #43366A;
+    width: 80%;
+    height: 20px;
+    border-radius: 20px;
+}
+
+.sam{
+    position: absolute;
+    background-color: #F86F03;
+    width: 50%;
+    height: 10px;
+    border-radius: 20px;
+    margin-top: 5px;
+}
+
+
+
+
+/* My-Skills end */
+
+/*  Portfolio-section */
+
+#Portfolio-section{
+    background-color: #31065A;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 102px;
+    padding-bottom: 130px;
+}
+.Portfolio{
+
+   text-align: center; 
+ 
+}
+.All-project{
+margin-top: 95px;
+margin-left: 150px;
+margin-right: 150px;
+}
+
+.project-part1{
+    display: flex;
+      gap: 15px;
+}
+
+.project-part1 > img:hover{
+    opacity: 0.5;
+}
+.project-part2 > img:hover{
+    opacity: 0.5;
+}
+.project-part2{
+    display: flex;
+      gap: 15px;
+      margin-top: 15px;
+}
+.project-part1 > img{
+    width: 250px;
+}
+.project-part2 > img{
+    width: 250px;
+}
+
+
+/* footer Part */
+
+.footer{
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    background-color: #a596b3;
+    text-align: center;
+}
+
